@@ -1,0 +1,64 @@
+baseURL = 'https://thatoneanimeguy-asian.github.io/fbla-1/'
+languageCode = 'en-us'
+title = 'BMS Clubs'
+theme = 'ananke'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true  # Allows raw HTML in Markdown
+
+[params]
+    background_color_class = "bg-dark-blue"
+
+[[menu.main]]
+    name       = "Home"
+    identifier = "menu.home"
+    url        = "/"
+    weight     = 1
+
+[[menu.main]]
+    name       = "Sports"
+    identifier = "menu.sports"
+    url        = "/sports/"
+    weight     = 2
+
+[[menu.main]]
+    name       = "Academics"
+    identifier = "menu.academics"
+    url        = "/academics/"
+    weight     = 3
+
+[[menu.main]]
+    name       = "Games and Fun"
+    identifier = "menu.gamesandfun"
+    url        = "/gamesandfun/"
+    weight     = 4
+
+[[menu.main]]
+    name       = "Other Clubs"
+    identifier = "menu.otherclubs"
+    url        = "/otherclubs/"
+    weight     = 5
+
+[[menu.main]]
+    name       = "Achievements"
+    identifier = "menu.achievements"
+    url        = "/achievements/"
+    weight     = 6
+
+[[menu.main]]
+    name       = "Registration"
+    identifier = "menu.registration"
+    url        = "/registration/"
+    weight     = 7
+
+[[menu.main]]
+    name       = "Bibliography"
+    identifier = "menu.bibliography"
+    url        = "/bibliography/"
+    weight     = 8
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
